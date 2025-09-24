@@ -42,7 +42,14 @@ class Triangle(Shape):
     def area(self):
             return 0.5 * self.base * self.height
 
+class trapizoid(Shape):
+    def __init__(self, a, b, height):
+            self.a = a
+            self.b = b  
+            self.height = height
 
+    def area(self):
+            return 0.5 * (self.a + self.b) * self.height
     
 class AreaCalculator:
     def __init__(self, shapes):
